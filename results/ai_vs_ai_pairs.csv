@@ -1,0 +1,11 @@
+A,B,A_wins,B_wins,draws,avg_game_length,seconds
+H1_Positional,H2_Window,36,60,4,25.9,13.2
+H1_Positional,H3_Threats,48,50,2,24.0,17.5
+H1_Positional,H4_Hybrid,21,75,4,22.9,25.8
+H2_Window,H3_Threats,65,28,7,29.2,31.0
+H2_Window,H4_Hybrid,33,44,23,33.7,40.3
+H3_Threats,H4_Hybrid,23,75,2,27.0,41.7
+H1_Positional,Random,96,4,0,11.2,1.4
+H2_Window,Random,100,0,0,11.9,5.7
+H3_Threats,Random,99,1,0,12.3,7.4
+H4_Hybrid,Random,100,0,0,11.5,11.8

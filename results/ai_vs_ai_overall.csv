@@ -1,0 +1,5 @@
+heuristic,games,wins,losses,draws,win_loss_ratio,win_rate_pct,avg_nodes_per_move
+H1_Positional,300,105,185,10,0.57,35.0,228
+H2_Window,300,158,108,34,1.46,52.7,342
+H3_Threats,300,101,188,11,0.54,33.7,332
+H4_Hybrid,300,194,77,29,2.52,64.7,348

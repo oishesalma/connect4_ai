@@ -1,0 +1,138 @@
+{
+  "depth": 4,
+  "games_per_pair": 100,
+  "pairs": [
+    {
+      "A": "H1_Positional",
+      "B": "H2_Window",
+      "A_wins": 36,
+      "B_wins": 60,
+      "draws": 4,
+      "avg_game_length": 25.9,
+      "seconds": 13.2
+    },
+    {
+      "A": "H1_Positional",
+      "B": "H3_Threats",
+      "A_wins": 48,
+      "B_wins": 50,
+      "draws": 2,
+      "avg_game_length": 24.0,
+      "seconds": 17.5
+    },
+    {
+      "A": "H1_Positional",
+      "B": "H4_Hybrid",
+      "A_wins": 21,
+      "B_wins": 75,
+      "draws": 4,
+      "avg_game_length": 22.9,
+      "seconds": 25.8
+    },
+    {
+      "A": "H2_Window",
+      "B": "H3_Threats",
+      "A_wins": 65,
+      "B_wins": 28,
+      "draws": 7,
+      "avg_game_length": 29.2,
+      "seconds": 31.0
+    },
+    {
+      "A": "H2_Window",
+      "B": "H4_Hybrid",
+      "A_wins": 33,
+      "B_wins": 44,
+      "draws": 23,
+      "avg_game_length": 33.7,
+      "seconds": 40.3
+    },
+    {
+      "A": "H3_Threats",
+      "B": "H4_Hybrid",
+      "A_wins": 23,
+      "B_wins": 75,
+      "draws": 2,
+      "avg_game_length": 27.0,
+      "seconds": 41.7
+    },
+    {
+      "A": "H1_Positional",
+      "B": "Random",
+      "A_wins": 96,
+      "B_wins": 4,
+      "draws": 0,
+      "avg_game_length": 11.2,
+      "seconds": 1.4
+    },
+    {
+      "A": "H2_Window",
+      "B": "Random",
+      "A_wins": 100,
+      "B_wins": 0,
+      "draws": 0,
+      "avg_game_length": 11.9,
+      "seconds": 5.7
+    },
+    {
+      "A": "H3_Threats",
+      "B": "Random",
+      "A_wins": 99,
+      "B_wins": 1,
+      "draws": 0,
+      "avg_game_length": 12.3,
+      "seconds": 7.4
+    },
+    {
+      "A": "H4_Hybrid",
+      "B": "Random",
+      "A_wins": 100,
+      "B_wins": 0,
+      "draws": 0,
+      "avg_game_length": 11.5,
+      "seconds": 11.8
+    }
+  ],
+  "overall": [
+    {
+      "heuristic": "H1_Positional",
+      "games": 300,
+      "wins": 105,
+      "losses": 185,
+      "draws": 10,
+      "win_loss_ratio": 0.57,
+      "win_rate_pct": 35.0,
+      "avg_nodes_per_move": 228
+    },
+    {
+      "heuristic": "H2_Window",
+      "games": 300,
+      "wins": 158,
+      "losses": 108,
+      "draws": 34,
+      "win_loss_ratio": 1.46,
+      "win_rate_pct": 52.7,
+      "avg_nodes_per_move": 342
+    },
+    {
+      "heuristic": "H3_Threats",
+      "games": 300,
+      "wins": 101,
+      "losses": 188,
+      "draws": 11,
+      "win_loss_ratio": 0.54,
+      "win_rate_pct": 33.7,
+      "avg_nodes_per_move": 332
+    },
+    {
+      "heuristic": "H4_Hybrid",
+      "games": 300,
+      "wins": 194,
+      "losses": 77,
+      "draws": 29,
+      "win_loss_ratio": 2.52,
+      "win_rate_pct": 64.7,
+      "avg_nodes_per_move": 348
+    }
+  ]
+}

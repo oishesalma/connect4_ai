@@ -1,0 +1,29 @@
+[
+  {
+    "depth_H4": 2,
+    "games": 100,
+    "H4_wins": 56,
+    "H2_wins": 33,
+    "draws": 11,
+    "avg_nodes_per_move": 24,
+    "seconds": 13.4
+  },
+  {
+    "depth_H4": 4,
+    "games": 100,
+    "H4_wins": 48,
+    "H2_wins": 35,
+    "draws": 17,
+    "avg_nodes_per_move": 342,
+    "seconds": 39.9
+  },
+  {
+    "depth_H4": 6,
+    "games": 40,
+    "H4_wins": 16,
+    "H2_wins": 17,
+    "draws": 7,
+    "avg_nodes_per_move": 4400,
+    "seconds": 137.0
+  }
+]
