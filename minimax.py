@@ -1,4 +1,5 @@
 """Depth-limited minimax with alpha-beta pruning for Connect Four."""
+import math
 import random
 from game import (valid_moves, drop_piece, undo_piece, has_won, is_full,
                   opponent)
@@ -32,7 +33,10 @@ class Agent:
         alpha, beta = -float("inf"), float("inf")
         for col in valid_moves(board):
             row = drop_piece(board, col, player)
-            score = self._minimax(board, self.depth - 1, alpha, beta,
+            # Search just below alpha so that equal scores are exact ties,
+            # not upper bounds left over from pruning.
+            score = self._minimax(board, self.depth - 1,
+                                  math.nextafter(alpha, -math.inf), beta,
                                   False, player)
             undo_piece(board, row, col)
             if score > best_score:
